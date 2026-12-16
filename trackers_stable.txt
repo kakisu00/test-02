@@ -28,7 +28,9 @@ udp://discover.curiousfacts.blog:6969/announce
 udp://tracker.evergarden.uk:1914/announce
 https://tracker.vectahosting.eu:443/announce
 udp://tracker.fastpeer.top:6969/announce
+http://static.nyap2p.com:8080/announce
 http://bt1.archive.org:6969/announce
+udp://open.ftorrent.com:443/announce
 udp://tracker.nyaa.net:6969/announce
 udp://tracker.ducks.party:1984/announce
 udp://announce.augrains.com:6969/announce
@@ -38,11 +40,11 @@ udp://t.overflow.biz:6969/announce
 https://004430.xyz:443/announce
 udp://tracker.cn.nyaa.net:6969/announce
 udp://t2.itrus.su:1212/announce
+udp://tracker.opentrackr.org:1337/announce
 http://tracker.ipv6tracker.ru:80/announce
 http://tracker.mywaifu.best:6969/announce
 udp://open.demonii.com:1337/announce
 http://tracker.dhitechnical.com:6969/announce
-udp://open.ftorrent.com:443/announce
 https://tracker.yume-hatsuyuki.moe:443/announce
 https://tracker.qingwapt.org:443/announce
 udp://su-data.com:6969/announce
@@ -55,7 +57,6 @@ udp://kolankoalastree.newtrackon.co.nz:1337/announce
 udp://tracker.okade.pro:1337/announce
 http://echostar.ddnsfree.com:8080/announce
 https://tracker.augrains.com:443/announce
-udp://tracker.opentrackr.org:1337/announce
 udp://tracker.bunk.im:6969/announce
 udp://tracker.ixuexi.click:6969/announce
 http://tracker.beeimg.com:6969/announce
