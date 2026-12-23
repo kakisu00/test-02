@@ -5,7 +5,6 @@ udp://tracker.torrent.eu.org:451/announce
 udp://tracker.qu.ax:6969/announce
 udp://martin-gebhardt.eu:25/announce
 udp://torrent.tracker.durukanbal.com:6969/announce
-http://wegkxfcivgx.ydns.eu:80/announce
 http://tracker.renfei.net:8080/announce
 http://tracker.dhitechnical.com:6969/announce
 https://t.213891.xyz:443/announce
@@ -27,6 +26,7 @@ udp://tracker.evergarden.uk:1914/announce
 https://tracker.vectahosting.eu:443/announce
 udp://tracker.fastpeer.top:6969/announce
 http://static.nyap2p.com:8080/announce
+http://wegkxfcivgx.ydns.eu:80/announce
 http://tracker.23794.top:6969/announce
 udp://tracker.nyaa.vc:6969/announce
 http://bt1.archive.org:6969/announce
