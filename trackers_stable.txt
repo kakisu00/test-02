@@ -36,11 +36,11 @@ udp://evan.im:6969/announce
 http://wegkxfcivgx.ydns.eu:80/announce
 http://tracker.23794.top:6969/announce
 udp://open.ftorrent.com:443/announce
-udp://tracker.okade.pro:1337/announce
 https://tracker.vectahosting.eu:443/announce
 udp://tracker.dler.com:6969/announce
 udp://seedpeer.net:6969/announce
 udp://tracker.cn.nyaa.net:6969/announce
+udp://tracker.okade.pro:1337/announce
 https://tracker.yume-hatsuyuki.moe:443/announce
 udp://su-data.com:6969/announce
 http://tracker.ipv6tracker.ru:80/announce
